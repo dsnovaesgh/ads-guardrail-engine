@@ -83,6 +83,7 @@ The production version reads Google Ads (REST API) and Meta (Graph API), takes s
 - [meeting-brief-rag](https://github.com/dsnovaesgh/meeting-brief-rag): meeting briefs from client WhatsApp groups, hybrid retrieval + cited generation
 - [pg-health-monitor](https://github.com/dsnovaesgh/pg-health-monitor): read-only Postgres/Supabase health checks, tested against real Postgres
 - [agent-ops-kit](https://github.com/dsnovaesgh/agent-ops-kit): multi-agent follow-up on the Claude Agent SDK, custom MCP server, guard hooks, evals
+- [chatwoot-agent-bot](https://github.com/dsnovaesgh/chatwoot-agent-bot): AI agent for Chatwoot inboxes, tested against a real Chatwoot in CI
 
 ## License
 
