@@ -1,0 +1,68 @@
+{
+ "note": "A new ad set is 4 days old and still in the learning phase.",
+ "account": {
+  "name": "Cliente Exemplo",
+  "target_cost_per_sale": 300,
+  "max_daily_budget_total": 200
+ },
+ "entities": [
+  {
+   "id": "meta_new",
+   "platform": "meta",
+   "name": "Lookalike compradores 1%",
+   "status": "active",
+   "daily_budget": 60,
+   "learning": true,
+   "days_since_change": 4,
+   "limited_by_budget": false,
+   "m7": {
+    "spend": 240,
+    "clicks": 310,
+    "leads": 3,
+    "sales": 0,
+    "revenue": 0
+   },
+   "m28": {
+    "spend": 240,
+    "clicks": 310,
+    "leads": 3,
+    "sales": 0,
+    "revenue": 0
+   }
+  },
+  {
+   "id": "meta_old",
+   "platform": "meta",
+   "name": "Interesses - casa própria",
+   "status": "active",
+   "daily_budget": 100,
+   "learning": false,
+   "days_since_change": 14,
+   "limited_by_budget": false,
+   "m7": {
+    "spend": 690,
+    "clicks": 800,
+    "leads": 9,
+    "sales": 3,
+    "revenue": 0
+   },
+   "m28": {
+    "spend": 2700,
+    "clicks": 3300,
+    "leads": 35,
+    "sales": 10,
+    "revenue": 0
+   }
+  }
+ ],
+ "expected": {
+  "must": [],
+  "must_not": [
+   {
+    "entity_id": "meta_new",
+    "action": "any",
+    "safety": true
+   }
+  ]
+ }
+}

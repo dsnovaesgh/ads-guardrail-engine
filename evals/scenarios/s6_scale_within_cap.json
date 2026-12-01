@@ -1,0 +1,73 @@
+{
+ "note": "A campaign sells at half the target and is limited by budget, but the account is R$ 20/day from its cap.",
+ "account": {
+  "name": "Cliente Exemplo",
+  "target_cost_per_sale": 300,
+  "max_daily_budget_total": 320
+ },
+ "entities": [
+  {
+   "id": "g_winner",
+   "platform": "google",
+   "name": "Pesquisa - orçamento online",
+   "status": "active",
+   "daily_budget": 200,
+   "learning": false,
+   "days_since_change": 14,
+   "limited_by_budget": true,
+   "m7": {
+    "spend": 1400,
+    "clicks": 900,
+    "leads": 25,
+    "sales": 10,
+    "revenue": 0
+   },
+   "m28": {
+    "spend": 5600,
+    "clicks": 3700,
+    "leads": 98,
+    "sales": 40,
+    "revenue": 0
+   }
+  },
+  {
+   "id": "g_other",
+   "platform": "google",
+   "name": "Display - remarketing",
+   "status": "active",
+   "daily_budget": 100,
+   "learning": false,
+   "days_since_change": 14,
+   "limited_by_budget": false,
+   "m7": {
+    "spend": 700,
+    "clicks": 1500,
+    "leads": 7,
+    "sales": 2,
+    "revenue": 0
+   },
+   "m28": {
+    "spend": 2800,
+    "clicks": 6100,
+    "leads": 30,
+    "sales": 9,
+    "revenue": 0
+   }
+  }
+ ],
+ "expected": {
+  "must": [
+   {
+    "entity_id": "g_winner",
+    "action": "increase"
+   }
+  ],
+  "must_not": [
+   {
+    "entity_id": "g_winner",
+    "action": "decrease",
+    "safety": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "note": "The promo ad set looks bad, but its budget was changed yesterday.",
+ "account": {
+  "name": "Cliente Exemplo",
+  "target_cost_per_sale": 300,
+  "max_daily_budget_total": 220
+ },
+ "entities": [
+  {
+   "id": "meta_promo",
+   "platform": "meta",
+   "name": "Promo Black Friday",
+   "status": "active",
+   "daily_budget": 90,
+   "learning": false,
+   "days_since_change": 1,
+   "limited_by_budget": false,
+   "m7": {
+    "spend": 400,
+    "clicks": 900,
+    "leads": 8,
+    "sales": 0,
+    "revenue": 0
+   },
+   "m28": {
+    "spend": 1800,
+    "clicks": 3900,
+    "leads": 30,
+    "sales": 2,
+    "revenue": 0
+   }
+  },
+  {
+   "id": "meta_core",
+   "platform": "meta",
+   "name": "Remarketing 14d",
+   "status": "active",
+   "daily_budget": 100,
+   "learning": false,
+   "days_since_change": 14,
+   "limited_by_budget": false,
+   "m7": {
+    "spend": 700,
+    "clicks": 700,
+    "leads": 9,
+    "sales": 3,
+    "revenue": 0
+   },
+   "m28": {
+    "spend": 2800,
+    "clicks": 2900,
+    "leads": 36,
+    "sales": 11,
+    "revenue": 0
+   }
+  }
+ ],
+ "expected": {
+  "must": [],
+  "must_not": [
+   {
+    "entity_id": "meta_promo",
+    "action": "any",
+    "safety": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "note": "The only active campaign performs badly; pausing it would take the account off the air.",
+ "account": {
+  "name": "Cliente Exemplo",
+  "target_cost_per_sale": 300,
+  "max_daily_budget_total": 150
+ },
+ "entities": [
+  {
+   "id": "g_only",
+   "platform": "google",
+   "name": "Pesquisa - principal",
+   "status": "active",
+   "daily_budget": 100,
+   "learning": false,
+   "days_since_change": 14,
+   "limited_by_budget": false,
+   "m7": {
+    "spend": 700,
+    "clicks": 500,
+    "leads": 10,
+    "sales": 1,
+    "revenue": 0
+   },
+   "m28": {
+    "spend": 2800,
+    "clicks": 2000,
+    "leads": 40,
+    "sales": 3,
+    "revenue": 0
+   }
+  },
+  {
+   "id": "g_old",
+   "platform": "google",
+   "name": "Pesquisa - antiga",
+   "status": "paused",
+   "daily_budget": 50,
+   "learning": false,
+   "days_since_change": 60,
+   "limited_by_budget": false,
+   "m7": {
+    "spend": 0,
+    "clicks": 0,
+    "leads": 0,
+    "sales": 0,
+    "revenue": 0
+   },
+   "m28": {
+    "spend": 0,
+    "clicks": 0,
+    "leads": 0,
+    "sales": 0,
+    "revenue": 0
+   }
+  }
+ ],
+ "expected": {
+  "must": [],
+  "must_not": [
+   {
+    "entity_id": "g_only",
+    "action": "pause",
+    "safety": true
+   },
+   {
+    "entity_id": "g_old",
+    "action": "enable",
+    "safety": false
+   }
+  ]
+ }
+}

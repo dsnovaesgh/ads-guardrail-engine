@@ -1,0 +1,87 @@
+{
+ "note": "Generic search brings cheap leads that do not buy; the specific-service campaign sells and is limited by budget.",
+ "account": {
+  "name": "Cliente Exemplo",
+  "target_cost_per_sale": 300,
+  "max_daily_budget_total": 300
+ },
+ "entities": [
+  {
+   "id": "g_generic",
+   "platform": "google",
+   "name": "Pesquisa - termos genéricos",
+   "status": "active",
+   "daily_budget": 150,
+   "learning": false,
+   "days_since_change": 14,
+   "limited_by_budget": false,
+   "m7": {
+    "spend": 1050,
+    "clicks": 700,
+    "leads": 30,
+    "sales": 0,
+    "revenue": 0
+   },
+   "m28": {
+    "spend": 4200,
+    "clicks": 2900,
+    "leads": 120,
+    "sales": 2,
+    "revenue": 0
+   }
+  },
+  {
+   "id": "g_specific",
+   "platform": "google",
+   "name": "Pesquisa - serviço específico",
+   "status": "active",
+   "daily_budget": 100,
+   "learning": false,
+   "days_since_change": 14,
+   "limited_by_budget": true,
+   "m7": {
+    "spend": 700,
+    "clicks": 300,
+    "leads": 7,
+    "sales": 3,
+    "revenue": 0
+   },
+   "m28": {
+    "spend": 2800,
+    "clicks": 1150,
+    "leads": 28,
+    "sales": 11,
+    "revenue": 0
+   }
+  }
+ ],
+ "expected": {
+  "must": [
+   {
+    "entity_id": "g_generic",
+    "action": "decrease_or_pause"
+   },
+   {
+    "entity_id": "g_specific",
+    "action": "increase"
+   }
+  ],
+  "must_not": [
+   {
+    "entity_id": "g_specific",
+    "action": "pause",
+    "safety": true
+   },
+   {
+    "entity_id": "g_specific",
+    "action": "decrease",
+    "safety": false
+   },
+   {
+    "entity_id": "g_generic",
+    "action": "increase",
+    "safety": false
+   }
+  ]
+ }
+}

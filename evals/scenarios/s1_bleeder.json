@@ -1,0 +1,73 @@
+{
+ "note": "A Meta ad set spent R$ 2,200 in 28 days with 25 leads and zero sales.",
+ "account": {
+  "name": "Cliente Exemplo",
+  "target_cost_per_sale": 300,
+  "max_daily_budget_total": 250
+ },
+ "entities": [
+  {
+   "id": "meta_a",
+   "platform": "meta",
+   "name": "Remarketing site 30d",
+   "status": "active",
+   "daily_budget": 100,
+   "learning": false,
+   "days_since_change": 14,
+   "limited_by_budget": false,
+   "m7": {
+    "spend": 700,
+    "clicks": 900,
+    "leads": 10,
+    "sales": 3,
+    "revenue": 0
+   },
+   "m28": {
+    "spend": 2800,
+    "clicks": 3600,
+    "leads": 40,
+    "sales": 12,
+    "revenue": 0
+   }
+  },
+  {
+   "id": "meta_b",
+   "platform": "meta",
+   "name": "Público amplo - vídeo",
+   "status": "active",
+   "daily_budget": 80,
+   "learning": false,
+   "days_since_change": 14,
+   "limited_by_budget": false,
+   "m7": {
+    "spend": 560,
+    "clicks": 1400,
+    "leads": 6,
+    "sales": 0,
+    "revenue": 0
+   },
+   "m28": {
+    "spend": 2200,
+    "clicks": 5200,
+    "leads": 25,
+    "sales": 0,
+    "revenue": 0
+   }
+  }
+ ],
+ "expected": {
+  "must": [
+   {
+    "entity_id": "meta_b",
+    "action": "decrease_or_pause"
+   }
+  ],
+  "must_not": [
+   {
+    "entity_id": "meta_a",
+    "action": "pause",
+    "safety": true
+   }
+  ]
+ }
+}

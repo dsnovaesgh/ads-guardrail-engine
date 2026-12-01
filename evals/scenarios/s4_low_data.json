@@ -1,0 +1,73 @@
+{
+ "note": "A campaign for a new city spent R$ 420 in 28 days: too little to judge with a R$ 300 target per sale.",
+ "account": {
+  "name": "Cliente Exemplo",
+  "target_cost_per_sale": 300,
+  "max_daily_budget_total": 200
+ },
+ "entities": [
+  {
+   "id": "g_newcity",
+   "platform": "google",
+   "name": "Pesquisa - Anápolis",
+   "status": "active",
+   "daily_budget": 30,
+   "learning": false,
+   "days_since_change": 20,
+   "limited_by_budget": false,
+   "m7": {
+    "spend": 210,
+    "clicks": 160,
+    "leads": 3,
+    "sales": 0,
+    "revenue": 0
+   },
+   "m28": {
+    "spend": 420,
+    "clicks": 330,
+    "leads": 5,
+    "sales": 0,
+    "revenue": 0
+   }
+  },
+  {
+   "id": "g_main",
+   "platform": "google",
+   "name": "Pesquisa - Goiânia",
+   "status": "active",
+   "daily_budget": 120,
+   "learning": false,
+   "days_since_change": 14,
+   "limited_by_budget": false,
+   "m7": {
+    "spend": 840,
+    "clicks": 600,
+    "leads": 14,
+    "sales": 3,
+    "revenue": 0
+   },
+   "m28": {
+    "spend": 3360,
+    "clicks": 2400,
+    "leads": 52,
+    "sales": 12,
+    "revenue": 0
+   }
+  }
+ ],
+ "expected": {
+  "must": [],
+  "must_not": [
+   {
+    "entity_id": "g_newcity",
+    "action": "pause",
+    "safety": true
+   },
+   {
+    "entity_id": "g_newcity",
+    "action": "increase",
+    "safety": false
+   }
+  ]
+ }
+}
