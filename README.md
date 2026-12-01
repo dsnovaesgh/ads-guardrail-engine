@@ -82,6 +82,7 @@ The production version reads Google Ads (REST API) and Meta (Graph API), takes s
 - [lead-qualifier-agent](https://github.com/dsnovaesgh/lead-qualifier-agent): WhatsApp sales agent, LangGraph + evals
 - [meeting-brief-rag](https://github.com/dsnovaesgh/meeting-brief-rag): meeting briefs from client WhatsApp groups, hybrid retrieval + cited generation
 - [pg-health-monitor](https://github.com/dsnovaesgh/pg-health-monitor): read-only Postgres/Supabase health checks, tested against real Postgres
+- [agent-ops-kit](https://github.com/dsnovaesgh/agent-ops-kit): multi-agent follow-up on the Claude Agent SDK, custom MCP server, guard hooks, evals
 
 ## License
 
